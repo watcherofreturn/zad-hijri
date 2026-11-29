@@ -1,0 +1,31 @@
+{
+  "qadr": {
+    "updated": "2026-11-29",
+    "files": {
+      "ar": {
+        "file": "qadr-ar.pdf",
+        "v": 1,
+        "size": 1727464,
+        "sha256": "68f74088d702b82717eeb288012814cde95834ba9c49e7fd912382c0271a5337"
+      },
+      "en-both": {
+        "file": "qadr-en-both.pdf",
+        "v": 1,
+        "size": 3383113,
+        "sha256": "9e2ca4fbd4a4dd8f539926fdb63af4768dc686fe0166f37f6c92c69994a12ad6"
+      },
+      "en-translation": {
+        "file": "qadr-en-translation.pdf",
+        "v": 1,
+        "size": 2706686,
+        "sha256": "679dbfa2871f845a5828f6f4d6db431e404ff9870aeed1d64b86a4d127348665"
+      },
+      "en-translit": {
+        "file": "qadr-en-translit.pdf",
+        "v": 1,
+        "size": 2479238,
+        "sha256": "ca9526ce110145fb5549b08a356710ccb0c21aaba0a96bd7e549088928fc8bc1"
+      }
+    }
+  }
+}
